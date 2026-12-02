@@ -352,8 +352,14 @@ a {
     flex-shrink: 0;
 }
 
-.form-row input,
+
 .form-row select {
+    width: 200px;
+    height: 25px;
+    box-sizing: border-box;
+}
+
+.form-row input{
     width: 200px;
     height: 25px;
     box-sizing: border-box;
